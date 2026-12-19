@@ -1,0 +1,13 @@
+metric,value
+n_eligible_al_fe_mn,2052
+n_samples_main,636
+n_positive_ef3,43
+auc_random_ef3_200km,0.9689
+auc_blocked_ef3_200km,0.7593
+inflation_ef3_200km,0.2096
+lift_top10_ef3,8.551
+capture_top10_ef3,0.86
+aitchison_enriched_vs_rest,1.628
+variation_ti_ba,1.0772
+variation_ti_k,0.2303
+variation_ba_k,0.8471

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this project, cite it."
+type: software
+title: "fe-mn-sedchem"
+version: 0.1.0
+date-released: 2026-12-20
+license: MIT
+authors:
+  - alias: beici-dev
+    name: "beici-dev"

@@ -1,0 +1,13 @@
+sample_id,sample_kind,analyte,value,unit,uncertainty,lod,qc_flag,instrument,standard,calibration_batch,commit,operator,date
+fe-mn-sedchem,marine sediment,n_eligible_al_fe_mn,2052.0,1,,,,sedchem parquet + assay stack,Taylor & McLennan 1985 crust,,local,,2026-12-20
+fe-mn-sedchem,marine sediment,n_samples_main,636.0,1,,,,sedchem parquet + assay stack,Taylor & McLennan 1985 crust,,local,,2026-12-20
+fe-mn-sedchem,marine sediment,n_positive_ef3,43.0,1,,,,sedchem parquet + assay stack,Taylor & McLennan 1985 crust,,local,,2026-12-20
+fe-mn-sedchem,marine sediment,auc_random_ef3_200km,0.9689,km,,,,sedchem parquet + assay stack,Taylor & McLennan 1985 crust,,local,,2026-12-20
+fe-mn-sedchem,marine sediment,auc_blocked_ef3_200km,0.7593,km,,,,sedchem parquet + assay stack,Taylor & McLennan 1985 crust,,local,,2026-12-20
+fe-mn-sedchem,marine sediment,inflation_ef3_200km,0.2096,km,,,,sedchem parquet + assay stack,Taylor & McLennan 1985 crust,,local,,2026-12-20
+fe-mn-sedchem,marine sediment,lift_top10_ef3,8.551,1,,,,sedchem parquet + assay stack,Taylor & McLennan 1985 crust,,local,,2026-12-20
+fe-mn-sedchem,marine sediment,capture_top10_ef3,0.86,1,,,,sedchem parquet + assay stack,Taylor & McLennan 1985 crust,,local,,2026-12-20
+fe-mn-sedchem,marine sediment,aitchison_enriched_vs_rest,1.628,1,,,,sedchem parquet + assay stack,Taylor & McLennan 1985 crust,,local,,2026-12-20
+fe-mn-sedchem,marine sediment,variation_ti_ba,1.0772,1,,,,sedchem parquet + assay stack,Taylor & McLennan 1985 crust,,local,,2026-12-20
+fe-mn-sedchem,marine sediment,variation_ti_k,0.2303,1,,,,sedchem parquet + assay stack,Taylor & McLennan 1985 crust,,local,,2026-12-20
+fe-mn-sedchem,marine sediment,variation_ba_k,0.8471,1,,,,sedchem parquet + assay stack,Taylor & McLennan 1985 crust,,local,,2026-12-20
